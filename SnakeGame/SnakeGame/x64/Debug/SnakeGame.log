@@ -1,0 +1,4 @@
+﻿  SnakeGame.cpp
+C:\Users\Asus\Desktop\files\TMC ASSESSMENT\2\C++\SnakeGame\SnakeGame\SnakeGame.cpp(256,22): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Asus\Desktop\files\TMC ASSESSMENT\2\C++\SnakeGame\SnakeGame\SnakeGame.cpp(399,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  SnakeGame.vcxproj -> C:\Users\Asus\Desktop\files\TMC ASSESSMENT\2\C++\SnakeGame\x64\Debug\SnakeGame.exe
